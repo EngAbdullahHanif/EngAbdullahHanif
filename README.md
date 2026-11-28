@@ -1,9 +1,25 @@
 # Abdullah Hanif
 
-Hi, I'm a Bioinformatician with a background in Machine Learning and Data Science, focused on applying computational methods to genomics and healthcare. I'm currently pursuing a Master's in Bioinformatics at Saarland University, where I'm exploring genomic language models for predicting antimicrobial resistance from bacterial DNA.
+**AI & Machine Learning Engineer**
 
-## Interests & Projects
-- **Bioinformatics**: Building single-cell genomics pipelines (scRNA-seq, scATAC-seq, spatial transcriptomics) to turn raw sequencing data into biological insight.
-- **Machine Learning**: Designing predictive models for applications across healthcare and genomics.
-- **Sequence Analysis**: Building tools to process and interpret biological sequence data.
-- **Web Development**: Building APIs with Python and Django for scalable backend systems.
+I build AI solutions for real-world problems, from technical design and system integration to deployment and evaluation.
+
+My background combines software engineering, applied AI, data engineering, and bioinformatics. I'm particularly interested in agentic AI, enterprise system integration, intelligent automation, and building reliable end-to-end AI applications.
+
+Currently completing my M.Sc. in Bioinformatics at Saarland University, Germany.
+
+## Areas of Interest
+
+- **AI Engineering:** LLM integration, AI agents, tool calling, MCP, and AI evaluation.
+- **Software Engineering:** Backend development, REST APIs, system architecture, and enterprise integration.
+- **Machine Learning:** Foundation models, predictive modelling, model evaluation, and uncertainty quantification.
+- **MLOps & Cloud:** Experiment tracking, CI/CD, containerization, and cloud-native deployment.
+- **Data Engineering:** Reproducible pipelines, workflow orchestration, data validation, and automation.
+- **Scientific Computing:** Genomic machine learning, protein language models, and computational biology.
+
+## Selected Projects
+
+- **[MutaScope](https://github.com/EngAbdullahHanif/mutascope)** — End-to-end AI platform for protein mutation prediction, combining foundation models, supervised ML, reproducible pipelines, and cloud-native deployment.
+- **Master's Thesis · DATABIOMIX** — Machine learning for numerical antibiotic MIC prediction directly from bacterial genome sequences.
+- **[PhageMatch](https://github.com/EngAbdullahHanif/phage-match)** — Machine learning research and genomic data pipelines for phage–bacteria interaction prediction.
+
