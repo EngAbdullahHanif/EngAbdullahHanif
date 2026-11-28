@@ -2,9 +2,7 @@
 
 **AI & Machine Learning Engineer**
 
-I build AI solutions for real-world problems, from technical design and system integration to deployment and evaluation.
-
-My background combines software engineering, applied AI, data engineering, and bioinformatics. I'm particularly interested in agentic AI, enterprise system integration, intelligent automation, and building reliable end-to-end AI applications.
+I build AI solutions for real-world problems, from technical design and system integration to deployment and evaluation. With a strong foundation in software engineering and applied AI, I enjoy turning complex problems into practical, reliable solutions.
 
 ## Areas of Interest
 
