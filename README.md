@@ -6,8 +6,6 @@ I build AI solutions for real-world problems, from technical design and system i
 
 My background combines software engineering, applied AI, data engineering, and bioinformatics. I'm particularly interested in agentic AI, enterprise system integration, intelligent automation, and building reliable end-to-end AI applications.
 
-Currently completing my M.Sc. in Bioinformatics at Saarland University, Germany.
-
 ## Areas of Interest
 
 - **AI Engineering:** LLM integration, AI agents, tool calling, MCP, and AI evaluation.
